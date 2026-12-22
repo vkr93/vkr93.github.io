@@ -1,166 +1,116 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projects</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            padding: 0;
-            background-color: #121212;
-            color: white;
-        }
-        header {
-            background-color: #1E1E1E;
-            color: orange;
-            text-align: center;
-            padding: 1rem 0;
-        }
-        .container {
-            width: 90%;
-            max-width: 1200px;
-            margin: 2rem auto;
-        }
-        .project-card {
-            background: #1E1E1E;
-            margin: 1rem 0;
-            padding: 1rem;
-            border-radius: 8px;
-            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
-            display: flex;
-            flex-direction: column;
-            gap: 1rem;
-        }
-        .project-card img {
-            width: 100%;
-            max-height: 200px;
-            object-fit: cover;
-            border-radius: 8px;
-        }
-        .project-card h3 {
-            margin: 0;
-            color: orange;
-        }
-        .project-card p {
-            margin: 0.5rem 0;
-            color: #BBBBBB;
-        }
-        .project-card a {
-            text-decoration: none;
-            color: orange;
-            font-weight: bold;
-        }
-        .project-card a:hover {
-            text-decoration: underline;
-        }
-        footer {
-            text-align: center;
-            margin-top: 2rem;
-            padding: 1rem 0;
-            background: #1E1E1E;
-            color: green;
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research | Vinod Kumar</title>
+  <meta name="description" content="Research at Rice University on light-driven chemical synthesis, metal recovery, thin-film electrodes and printed energy storage.">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:title" content="Research | Vinod Kumar">
+  <meta property="og:description" content="Research at Rice University on light-driven chemical synthesis, metal recovery, thin-film electrodes and printed energy storage.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://vkr93.github.io/images/6.png">
+  <link rel="icon" type="image/svg+xml" href="../assets/mark.svg">
+  <link rel="stylesheet" href="../assets/portfolio.css">
+  <script defer src="../assets/navigation.js"></script>
 </head>
-<body>
-
-<header>
-    <h1>Ongoing Projects</h1>
-    <p>Here is list of projects currently going on at <a href='https://www.rice.edu/'> MSNE Rice Univeristy</a></p>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+  <div class="wrap mastrow">
+    <a class="identity" href="../index.html"><img src="../assets/mark.svg" alt="" width="40" height="42">Vinod Kumar</a>
+    <nav id="navigation" aria-label="Main">
+      <a href="../index.html#about">About</a>
+      <a href="../index.html#research" aria-current="page">Research</a>
+      <a href="../index.html#publications">Publications</a>
+      <a href="../index.html#experience">Experience</a>
+      <a href="../index.html#teaching">Teaching</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+    <a class="cv" href="../files/Vinod-Kumar-CV.pdf" download="Vinod-Kumar-CV.pdf">Download CV <svg class="i download" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg></a>
+    <button type="button" id="toggle" aria-controls="navigation" aria-label="Menu" aria-expanded="false"><svg class="i menu" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M2 6h20M2 12h20M2 18h20"/></svg><svg class="i close" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+  </div>
 </header>
-
-<div class="container">
-    <!-- Project 1 -->
-    <div class="project-card">
-        <!-- <img src="project1.jpg" alt="Project 1 Image"> -->
-        <h3>Project 1 - Doped TMDs for Electrochemical CO2 reduction.</h3>
-        <p>
-        <li>Preparing doped 2D materials systems for effective electro/photo reduction of CO2</li>
-        <li>Performing characterization of prepared materials by advanced tools. (SEM/EDS, XRD, Raman, XPS, TEM)</li>
-        <li>Studying CO2 electrochemical reduction characteristics of prepared material.</li>
-        <li>Optimized the cell atmosphere by modifying the electrolytes, membranes, and potentials.</li> 
-        <li>Studying the electrochemical CO2 reduction products through GC-MS and NMR</li>   
-        </p>
-        <!-- <a href="#">Learn More</a> -->
+<main id="main">
+  <div class="pageintro">
+    <div class="wrap">
+      <a class="textlink" href="../index.html">Portfolio <svg class="i back" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg></a>
+      <h1>Research projects</h1>
+      <p>I study how the structure of a material changes what happens at its surface, from the first step in a chemical reaction to the capture of a metal ion.</p>
+      <div class="jumps"><a href="#peroxide">Photocatalysis</a><a href="#cobalt">Cobalt recovery</a><a href="#films">Thin films</a><a href="#collaborations">Other studies</a><a href="#earlier">Earlier work</a></div>
     </div>
-
-    <!-- Project 2 -->
-    <div class="project-card">
-        <!-- <img src="project2.jpg" alt="Project 2 Image"> -->
-        <h3>Project 2 - 2D Heterostructures for Photocatalytic H2O2 Production (Ongoing)</h3>
-        <p>
-            <li>Synthesizing Organic/inorganic 2D heterostructures. (COF and TMDs) </li>
-            <li>Optimizing the ratio of both materials in heterostructure and understanding the mechanism for photocatalytic reaction</li>
-           <li>Analyzing the characteristics of heterostructure using XPS, XRD, BET, TGA, PL, TEM and UPS.</li> 
-            <li>Studying the product concentration using UV-Vis Spectroscopy</li>   
-            </p>
-        <!-- <a href="#">Learn More</a> -->
+  </div>
+  <section id="peroxide" class="study">
+    <div class="wrap section studygrid">
+      <figure><div class="model peroxide"><img src="../assets/peroxide.webp" alt="Illustration of a hydrogen peroxide molecule above a molybdenum disulfide lattice." width="960" height="583" loading="lazy"></div><figcaption>Conceptual illustration · Not to scale</figcaption></figure>
+      <div>
+        <div class="eyebrow">Photocatalysis · Published · 2025</div>
+        <h2>Hydrogen peroxide under visible light</h2>
+        <p>Hydrogen peroxide usually comes from a multistep industrial process. Our team studied whether oxygen, water and visible light could supply the same product without a sacrificial reagent.</p><p>I combined molybdenum disulfide (MoS₂) nanosheets with a covalent organic framework (COF) and varied the amount of MoS₂. The formulation with 3 wt% MoS₂ produced <strong>667 μmol of H₂O₂ per gram of catalyst per hour</strong> in oxygen-saturated water.</p><p>I presented this work at the 2026 Materials Research Society Fall Meeting in Boston.</p>
+        <a class="textlink" href="https://doi.org/10.1021/acsami.5c23791">Read the ACS paper <svg class="i out" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      </div>
     </div>
-
-    <!-- Add more project cards as needed -->
-</div>
-
-<header>
-    <h1>Previous Projects</h1>
-    <p>Here is list of some other research projects I have been part</p>
-</header>
-
-<div class="container">
-    <!-- Project 1 -->
-    <div class="project-card">
-        <!-- <img src="project1.jpg" alt="Project 1 Image"> -->
-        <h3>1. Water quality assessment of groundwater resources in rural areas of Karachi, Pakistan.</h3>
-        <p>This research was undertaken to assess drinking water quality in the rural areas surrounding Karachi, Pakistan. 
-        <p>Samples were collected in the monitoring of the Pakistan Council of Research in Water Resources (PCRWR) and tested for physicochemical and bacteriological
-                parameters (PCB) using geographical information system (GIS).</p> 
-        <p>Further, the results were compared with World Health Organization (WHO) standards
-            for human consumption</p>
-        </p> 
-        <p>This work was published here: <a href="https://www.researchgate.net/profile/Zohaib-Bughio/publication/386182439_Water_quality_assessment_of_groundwater_resources_in_rural_areas_of_Karachi_Pakistan/links/67481025359dcb4d9d3e257d/Water-quality-assessment-of-groundwater-resources-in-rural-areas-of-Karachi-Pakistan.pdf">Article Link</a></p>
+  </section>
+  <section id="cobalt" class="study soft">
+    <div class="wrap section studygrid">
+      <figure><div class="model cobalt"><img src="../assets/cobalt.webp" alt="Illustration of cobalt ions near the pores of an organic framework." width="960" height="583" loading="lazy"></div><figcaption>Conceptual illustration · Not to scale</figcaption></figure>
+      <div>
+        <div class="eyebrow">Metal recovery · Ongoing</div>
+        <h2>Recovering cobalt from water</h2>
+        <p>A dilute stream of cobalt can also contain much higher concentrations of other ions. Can a porous material capture cobalt under those conditions and then serve as an electrode?</p><p>I study a bipyridine-based covalent organic framework (COF) in simulated wastewater. I vary the salt concentration and the mix of competing ions, then use X-ray photoelectron and infrared spectroscopy to investigate how the metals bind.</p><p>I test the metal-loaded frameworks as electrodes for hydrogen and oxygen evolution in alkaline water.</p>
+        
+      </div>
     </div>
-    
-    <div class="project-card">
-        <!-- <img src="project1.jpg" alt="Project 1 Image"> -->
-        <h3>2. Preparation of Superhydrophobic coatings for different surfaces using rice husk .</h3>
-        <p>Co-Supervised this thesis, done by undergrad students. This work focus on developing organic coatings using Rice Husk, characterzing the coating and checking its application on metal, glass and polymer</p>
-        <p>This work was proceeded as a undergrad Thesis</p>
-        <!-- <a href="#">Learn More</a> -->
+  </section>
+  <section id="films" class="study">
+    <div class="wrap section studygrid">
+      <figure><div class="model films"><img src="../assets/films.webp" alt="Exploded schematic of a metal-functionalized porous film on a layered electrode." width="960" height="583" loading="lazy"></div><figcaption>Conceptual illustration · Not to scale</figcaption></figure>
+      <div>
+        <div class="eyebrow">Thin films · Ongoing</div>
+        <h2>Thin films for electrocatalysis</h2>
+        <p>A catalyst powder needs a connection to a current collector before it can work as an electrode. Growing the material directly on a conductive surface gives us a way to study that interface.</p><p>I use chemical vapor deposition to grow covalent organic framework films on conductive glass. I examine their ordering with grazing-incidence wide-angle X-ray scattering and test how firmly they adhere to the substrate.</p><p>I then anchor metal sites in the films and measure their activity in electrochemical reactions, including oxygen reduction and hydrogen evolution.</p>
+        
+      </div>
     </div>
-
-    <div class="project-card">
-        <!-- <img src="project1.jpg" alt="Project 1 Image"> -->
-        <h3>3. Synthesis and Characterization of ZnO Nanoparticles for MB dye degradation under sunlight.</h3>
-        <p>Co-Supervised this thesis, done by undergrad students. This work focus on developing ZnO, characterzing this and checking it application for photocatalytic MB dye degradation</p>
-        <p>The ZnO particles were characterized using SEM,XRD, FTIR, UV-visible and Zeta particle and zeta potential and dye degradation studies were done under sunlight.</p>
-        <p>This work was proceeded as a undergrad Thesis</p>
-        <!-- <a href="#">Learn More</a> -->
+  </section>
+  <section class="soft chapter" id="collaborations">
+    <div class="wrap section split">
+      <h2>Other studies</h2>
+      <div>
+        <article class="entry"><span class="when">Ongoing · Photocatalysis</span><h3>Light-driven urea synthesis</h3><p>I’m testing whether a nickel-containing organic framework paired with a metal oxide can promote carbon–nitrogen bond formation under light. I compare the optical response of the materials and check how reproducibly the experiments yield urea.</p></article>
+        <article class="entry"><span class="when">Collaborative project · Energy storage</span><h3>3D-printed microsupercapacitors</h3><p>I synthesized and characterized 1T-MoS₂, helped formulate the conductive ink and tested device performance. My collaborators used microplasma-assisted 3D printing to deposit the ink on different substrates.</p></article>
+        <article class="entry"><span class="when">Electrochemistry</span><h3>Carbon dioxide electroreduction</h3><p>I prepared doped transition metal dichalcogenides and studied how changing the electrolyte and applied potential affects electrochemical CO₂ reduction. I used spectroscopy and diffraction to characterize the catalysts.</p></article>
+      </div>
     </div>
-
-    <div class="project-card">
-        <!-- <img src="project1.jpg" alt="Project 1 Image"> -->
-        <h3>4. Production and characterization of GO/RGO-Polymer Composite.</h3>
-        <p>Co-supervised this work, done by undergrad students. This work focus on developing and GO/Polymer nanocomposite; to see how the Graphene incorporation improves the mehcanical behavior of polymer.</p>
-        <p>This work was carried out in collobration with PCSIR. We analyzed the mechanical behavior of sheet i.e Tensile Strength.</p>
-        <p>This work was proceeded as a undergrad Thesis and was presented in 1st International Conference on Advance Materials and Processing at MUET Jamshoro (2017) </p>
-        <!-- <a href="#">Learn More</a> -->
+  </section>
+  <section class="chapter" id="earlier">
+    <div class="wrap section split">
+      <h2>Earlier work</h2>
+      <div>
+        <article class="entry"><h3>Groundwater quality near Karachi</h3><p>Our team analyzed physicochemical and bacteriological measurements from rural communities around Karachi. We mapped the results and compared them with World Health Organization drinking water guidelines.</p></article>
+        <article class="entry"><h3>Graphene oxide in polymer nanofibers</h3><p>For my master’s thesis at Mehran University of Engineering and Technology, I incorporated graphene oxide into electrospun polyvinyl alcohol fibers and studied how crosslinking affected the material.</p></article>
+        <article class="entry"><h3>Student research in materials engineering</h3><p>I co-supervised undergraduate projects on water-repellent coatings made from rice husk, sunlight-driven dye degradation with zinc oxide, and the mechanical properties of graphene–polymer composites.</p></article>
+      </div>
     </div>
-
-    <!-- Project 2 -->
-    <div class="project-card">
-        <!-- <img src="project2.jpg" alt="Project 2 Image"> -->
-        <h3>5. Barium doped Ceria(BDC) Nanocomposite materials for energy applications.</h3>
-        <p>This works is completed and under process of publication. This work focus on developing material for Fuel Cell Applications</p>
-        <!-- <a href="#">Learn More</a> -->
+  </section>
+</main>
+<footer id="contact">
+  <div class="wrap">
+    <div class="footmain">
+      <div>
+        <h2>Get in touch</h2>
+        <p>For research collaborations, speaking invitations or questions about my work, email me at Rice.</p>
+        <a class="address" href="mailto:vk28@rice.edu">vk28@rice.edu <svg class="i out" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      </div>
+      <div class="profiles">
+        <a class="textlink" href="https://scholar.google.com/citations?user=iCQ1b-MAAAAJ&amp;hl=en">Google Scholar <svg class="i out" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+        <a class="textlink" href="https://orcid.org/0000-0003-4903-7237">ORCID <svg class="i out" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+        <a class="textlink" href="https://www.linkedin.com/in/vkr93/">LinkedIn <svg class="i out" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+        <a class="textlink" href="https://github.com/vkr93">GitHub <svg class="i out" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      </div>
     </div>
-
-    <!-- Add more project cards as needed -->
-</div>
-
-<footer>
-    <p>&copy; 2024 Vinod Kumar. All rights reserved.</p>
+    <div class="footline"><span>© 2026 Vinod Kumar</span><a href="#top">Back to top <svg class="i up" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M12 21V4m-7 7 7-7 7 7"/></svg></a></div>
+  </div>
 </footer>
-
 </body>
 </html>
