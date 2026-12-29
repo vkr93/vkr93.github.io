@@ -18,11 +18,11 @@ Open the appropriate file and use the pencil icon. Edit the title, date or descr
 | Degrees, selected coursework, courses and workshops | [Education](../experience/education/index.html) |
 | Conferences and seminars | [Conferences](../experience/conferences/index.html) |
 | Teaching and mentoring | [Teaching](../teaching/index.html) |
-| Honors and awards | [Honors](../honors/index.html) |
+| Honors and awards | [Honors & Awards](../honors/index.html) |
 | Published papers and book contributions | [Publications](../publications/index.html) |
 | Resume link (two-page PDF) | [Vinod-Kumar-CV.pdf](../files/Vinod-Kumar-CV.pdf) |
 
-Professional Experience opens on Work. Education, Conferences and Honors each have their own page. Use the Teaching page for the Dawood University roles and the MUET graduate internship. Describe technical skills where you used them in each role.
+Professional Experience opens on Work. Education and Conferences are sub-tabs. Honors & Awards has its own tab in the main menu. Use the Teaching page for the Dawood University roles and the MUET graduate internship. Describe technical skills where you used them in each role.
 
 On Education, edit the `coursework` line for a degree or add an item to the `workshops` group for a course or workshop. Keep the `dates` field for the year or date range.
 

@@ -48,8 +48,8 @@ li::marker{font-size:.85em;color:var(--link)}
 nav{grid-row:1;grid-column:1/-1}
 #sections{display:contents}
 .menu-button{display:none}
-nav{display:flex;gap:0 12px;align-items:center;justify-content:space-between;border-bottom:1px solid #cbd7dd;flex-wrap:wrap}
-nav a{white-space:nowrap;font-size:clamp(.84rem,1.22vw,1rem);font-weight:bold;color:#465663;position:relative;text-decoration:none;padding:9px 0 17px;letter-spacing:-.015em}
+nav{display:flex;gap:0 9px;align-items:center;justify-content:space-between;border-bottom:1px solid #cbd7dd;flex-wrap:wrap}
+nav a{white-space:nowrap;font-size:clamp(.785rem,1.215vw,.93rem);font-weight:bold;color:#465663;position:relative;text-decoration:none;padding:9px 0 17px;letter-spacing:-.015em}
 nav a:hover,nav a[aria-current]{color:#0a5578}
 nav a[aria-current]::after{content:"";position:absolute;bottom:-1px;height:2px;background:currentColor;left:0;right:0}
 .cv{display:inline-flex;align-items:center;gap:4px}
