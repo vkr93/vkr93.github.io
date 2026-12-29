@@ -1,0 +1,12 @@
+title: Vinod Kumar
+url: https://vkr93.github.io
+permalink: /blog/:year/:month/:day/:title/
+exclude:
+  - files/Resume_Vinodk_24.pdf
+  - README.md
+  - prepros-6.config
+  - node_modules
+  - vendor
+  - Gemfile
+  - Gemfile.lock
+description: "Vinod Kumar, Fulbright Fellow and PhD candidate in Materials Science and NanoEngineering at Rice University."

@@ -1,0 +1,30 @@
+---
+layout: default
+---
+<h1>{{ page.title | escape }}</h1>
+{{ content }}
+{% for group in page.groups %}
+  {% unless group.hidden %}
+    {% if group.items.size > 0 %}
+      <section id="{{ group.id }}">
+        {% if group.heading %}<h2>{{ group.heading | escape }}</h2>{% endif %}
+        {% for item in group.items %}
+          <article>
+            <h3>{{ item.title | escape }}</h3>
+            {% if item.meta %}<p class="meta">{{ item.meta | escape }}</p>{% endif %}
+            {% if item.text %}<p>{{ item.text | escape }}</p>{% endif %}
+            <div class="activity-links">
+              {% for link in item.links %}
+                {% assign address = link[1] | strip %}
+                {% assign protocol = address | slice: 0, 8 %}
+                {% if protocol == 'https://' %}
+                  <a href="{{ address | escape }}" aria-label="{{ link[0] | escape }} · {{ item.title | escape }}">{{ link[0] | escape }}</a>
+                {% endif %}
+              {% endfor %}
+            </div>
+          </article>
+        {% endfor %}
+      </section>
+    {% endif %}
+  {% endunless %}
+{% endfor %}

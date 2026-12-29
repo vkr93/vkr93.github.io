@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>{{ page.title | escape }} · Vinod Kumar</title>
+  <meta name="description" content="{{ page.description | default: site.description | escape }}">
+  <link rel="stylesheet" href="/assets/portfolio.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <div class="site">
+    <header class="profile">
+      <a class="portrait" href="/" aria-label="Vinod Kumar, home">
+        <img src="/assets/vinod-kumar.webp" width="550" height="550" alt="Vinod Kumar on the Rice University campus">
+      </a>
+      <div class="identity">
+        <a class="name" href="/">Vinod Kumar</a>
+        <p>PhD Candidate<span class="sep"> · </span><br>Fulbright Fellow</p>
+        <p>Rice University<span class="sep"> · </span><br>Houston, Texas</p>
+      </div>
+      <div class="links" aria-label="Contact and academic profiles">
+        <a href="mailto:vk28@rice.edu">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          vk28@rice.edu
+        </a>
+        <a href="https://scholar.google.com/citations?user=iCQ1b-MAAAAJ&amp;hl=en">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 9 12 4 23 9 12 14Z M5 11v5c4 3.5 10 3.5 14 0v-5m3-1v6"/></svg>
+          Google Scholar
+        </a>
+        <a href="https://www.linkedin.com/in/vkr93/">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="3"/><path d="M7 10v7m0-10v.2M11 17v-7m0 3c0-4 6-4.5 6 0v4" stroke-width="2.2"/></svg>
+          LinkedIn
+        </a>
+        <a href="https://orcid.org/0000-0003-4903-7237">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7.5 10v6.5m0-9v.1M11.3 8h2a4.3 4.3 0 0 1 0 8.6h-2Z"/></svg>
+          ORCID
+        </a>
+        <a href="https://github.com/vkr93">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21v-3c-2 1-4 0-4.6-1.5L3 15m6 3q0-1.6 1-2.5c-5-.6-6-3-6-6Q4 7.2 5.5 6c-.4-1.2-.35-2.4.1-3.5q1.7 0 4 1.5 2.4-.6 4.8 0 2.3-1.5 4-1.5c.45 1.1.5 2.3.1 3.5Q20 7.2 20 9.5c0 3-1 5.4-6 6q1 1 1 2.5v3"/></svg>
+          GitHub
+        </a>
+      </div>
+    </header>
+    <div class="right">
+      <nav aria-label="Main">
+        <a href="/" {% if page.section == 'home' %}aria-current="page"{% endif %}>Home</a>
+        <a href="/publications/" {% if page.section == 'publications' %}aria-current="page"{% endif %}>Publications</a>
+        <a href="/leadership/" {% if page.section == 'leadership' %}aria-current="page"{% endif %}>Leadership</a>
+        <a href="/experience/" {% if page.section == 'experience' %}aria-current="page"{% endif %}>Experience</a>
+        <a href="/teaching/" {% if page.section == 'teaching' %}aria-current="page"{% endif %}>Teaching</a>
+        <a href="/honors/" {% if page.section == 'honors' %}aria-current="page"{% endif %}>Honors</a>
+        <a href="/blog/" {% if page.section == 'blog' %}aria-current="page"{% endif %}>Travel &amp; Blog</a>
+        <a class="cv" href="/files/Vinod-Kumar-CV.pdf" download="Vinod-Kumar-CV.pdf" aria-label="Download CV (PDF)">CV <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a>
+      </nav>
+      <main id="content" tabindex="-1">
+        {{ content }}
+      </main>
+    </div>
+  </div>
+</body>
+</html>

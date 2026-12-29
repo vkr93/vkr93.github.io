@@ -1,0 +1,42 @@
+# Editing Vinod’s portfolio
+
+Make edits on the review branch while you are reviewing the site. The GitHub Pages workflow builds and publishes changes to the main branch.
+
+## Update an activity
+
+Open the appropriate file and use the pencil icon. Edit the title, date or description in the block for the activity. Keep the indentation and quotation marks. To add a new activity, duplicate an item in the same group.
+
+| What to edit | File |
+| --- | --- |
+| About me, interests and background | [index.html](../index.html) |
+| Contact details and navigation | [Shared layout](../_layouts/default.html) |
+| Leadership, volunteering and memberships | [Leadership](../leadership/index.html) |
+| Education, employment, conferences, workshops and skills | [Experience](../experience/index.html) |
+| Teaching and mentoring | [Teaching](../teaching/index.html) |
+| Honors and awards | [Honors](../honors/index.html) |
+| Published papers and book contributions | [Publications](../publications/index.html) |
+| Downloadable CV | [Vinod-Kumar-CV.pdf](../files/Vinod-Kumar-CV.pdf) |
+
+Each entry has its own links. Paste a full HTTPS address between the quotes. Empty values stay out of the page. A link can point to an individual post, a video, an event or an organization. Change the label when needed. The site also accepts additional platforms.
+
+```yaml
+        links:
+          LinkedIn: ""
+          Facebook: ""
+          Instagram: ""
+          YouTube: ""
+          Website: ""
+```
+
+The repository and all its branches are public. Keep personal contacts, unpublished work and student material without publication permission out of the files. Hidden headings and HTML comments are still readable in the source.
+
+The Publications file has empty headings for manuscripts under review and in preparation. The Experience file also retains an empty GRE heading, and Teaching has a place for approved student testimonials. They stay hidden while marked `hidden: true` or empty. When a paper appears, add its citation to a published year group. Only add a testimonial with the student's permission to publish the wording, name and any linked media.
+
+## Add a travel or blog post
+
+1. Open [the post template](New-post.md) in Code view and copy the entire file, including both lines of three dashes.
+2. In [the posts folder](../_posts) choose **Add file → Create new file**. Name the file with the date and a short title, for example `2027-01-09-a-day-in-houston.md`.
+3. Fill in the title, place, summary and post. Add any links you want to show. Use a past or current date.
+4. Commit the file. The site lists the post by date, newest first. No menu changes are needed.
+
+For an optional photo, upload it to the images folder and add a line such as `![A description of the photo](/images/houston.jpg)` to the post. Use short filenames without spaces.

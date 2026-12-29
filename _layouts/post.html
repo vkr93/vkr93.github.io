@@ -1,0 +1,18 @@
+---
+layout: default
+---
+<a href="/blog/" class="back">← Travel &amp; Blog</a>
+<h1>{{ page.title | escape }}</h1>
+<p class="meta">{{ page.date | date: "%B %Y" }} · {{ page.place | escape }}</p>
+<div class="prose">
+  {{ content }}
+</div>
+<div class="activity-links">
+  {% for link in page.links %}
+    {% assign address = link[1] | strip %}
+    {% assign protocol = address | slice: 0, 8 %}
+    {% if protocol == 'https://' %}
+      <a href="{{ address | escape }}">{{ link[0] | escape }}</a>
+    {% endif %}
+  {% endfor %}
+</div>
