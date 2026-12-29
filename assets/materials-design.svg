@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144">
+  <title>Porous network and layered material</title>
+  <defs>
+    <path id="sheet" d="M9 0 72-30 135 0 72 30Z"/>
+    <path id="grid" d="M25-7.5 88 22.5M40.5-15 103.5 15M56-22.5 119 7.5M25 7.5 88-22.5M40.5 15 103.5-15M56 22.5 119-7.5"/>
+    <g id="layer" stroke-linejoin="round">
+      <path d="M9 0v6l63 30 63-30V0" fill="#207d88"/>
+      <path d="M72 30v6l63-30V0Z" fill="#175b71"/>
+      <use href="#sheet" fill="#b1e0e1"/>
+      <use href="#grid" fill="none" stroke="#477f8a" stroke-width="1.1"/>
+    </g>
+    <g id="ring">
+      <path d="M-23 0-11.5-11h23L23 0 11.5 11h-23Z" fill="#fbfdff"/>
+      <g fill="#2497a0" stroke-width="1.5">
+        <circle cx="-23" r="3.6"/><circle cx="23" r="3.6"/>
+        <circle cx="-11.5" cy="-11" r="3.6"/><circle cx="11.5" cy="-11" r="3.6"/>
+        <circle cx="-11.5" cy="11" r="3.6"/><circle cx="11.5" cy="11" r="3.6"/>
+      </g>
+    </g>
+  </defs>
+  <g stroke="#134760" stroke-width="2.7" stroke-linejoin="round">
+    <use href="#layer" y="98"/>
+    <use href="#layer" y="76"/>
+    <g stroke="#65949f" stroke-dasharray="3 5" stroke-width="1.6">
+      <path d="M14.5 53v19M37.5 64v23M106.5 64v23M129.5 53v19M72 74v26"/>
+    </g>
+    <g transform="translate(72 43)">
+      <use href="#ring" y="-22"/><use href="#ring" x="-34.5" y="-11"/><use href="#ring" x="34.5" y="-11"/>
+      <use href="#ring" x="-34.5" y="11"/><use href="#ring" x="34.5" y="11"/><use href="#ring" y="22"/>
+      <use href="#ring"/>
+      <g fill="#ffc259" stroke-width="1.65">
+        <circle cx="-23" r="4.6"/><circle cx="23" r="4.6"/>
+        <circle cx="-11.5" cy="-11" r="4.6"/><circle cx="11.5" cy="11" r="4.6"/>
+        <circle cx="46" cy="-22" r="4.6"/><circle cx="-46" cy="22" r="4.6"/>
+      </g>
+    </g>
+  </g>
+</svg>

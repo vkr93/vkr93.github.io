@@ -37,6 +37,10 @@ The repository and all its branches are public. Keep personal contacts, unpublis
 
 The Publications file has empty headings for manuscripts under review and in preparation. The Experience file also retains an empty GRE heading, and Teaching has a place for approved student testimonials. They stay hidden while marked `hidden: true` or empty. When a paper appears, add its citation to a published year group. Only add a testimonial with the student's permission to publish the wording, name and any linked media.
 
+## Edit a research area
+
+In [Research Areas](../research/index.html), each area has a title, keywords, bullet points and links. Put each new bullet on its own line under `points` using the same indentation. The `diagram` and `alt` fields set the illustration and its accessible description. Keep the IDs for design, conversion and storage so the links on the home page still work. If you rename an area, update its label on the [home page](../index.html) too.
+
 ## Add a travel or blog post
 
 1. Open [the post template](New-post.md) in Code view and copy the entire file, including both lines of three dashes.

@@ -1,31 +1,50 @@
 ---
-layout: activities
+layout: default
 section: research
-title: Research areas
+title: Research Areas
+description: "Vinod Kumar designs functional materials for energy conversion and storage, with interests in photocatalysis, electrocatalysis, batteries, and supercapacitors."
 groups:
   - id: research
     items:
-      - title: "Two-dimensional materials and thin films"
-        text: "I study how the structure and interfaces of very thin materials affect the way they absorb light and transfer charge. In our work on hydrogen peroxide synthesis, we combined molybdenum disulfide nanosheets with a porous organic framework."
+      - title: "Functional Materials Design"
+        id: design
+        diagram: "/assets/materials-design.svg"
+        alt: "A porous hexagonal network stacked on two sheets of a layered material."
+        keywords: "2D materials · Porous frameworks · Thin films"
+        points:
+          - "I combine nanosheets with covalent organic frameworks to control how electrons move across their interfaces."
+          - "I use X-ray diffraction, spectroscopy, and microscopy to connect changes in crystal structure and bonding to performance."
         links:
-          Hydrogen peroxide study: "https://doi.org/10.1021/acsami.5c23791"
+          MoS₂–COF heterostructures: "https://doi.org/10.1021/acsami.5c23791"
           LinkedIn: ""
           Facebook: ""
           Instagram: ""
           YouTube: ""
           Website: ""
-      - title: "Photocatalysis and electrocatalysis"
-        text: "I’m interested in how light or an applied voltage can drive chemical reactions at a surface. My published work includes studies of catalysts for hydrogen and oxygen evolution in water electrolysis."
+      - title: "Energy Conversion"
+        id: conversion
+        diagram: "/assets/energy-conversion.svg"
+        alt: "A water electrolysis cell produces hydrogen at the negative electrode and oxygen at the positive electrode."
+        keywords: "Photocatalysis · Electrocatalysis"
+        points:
+          - "I design photocatalysts that use visible light to produce hydrogen peroxide from water and oxygen."
+          - "I study how electrocatalysts reduce the voltage needed to split water into hydrogen and oxygen."
         links:
-          Water electrolysis study: "https://doi.org/10.1016/j.ijhydene.2023.02.049"
-          Hydrogen evolution study: "https://doi.org/10.1016/j.mtsust.2023.100585"
+          Water electrolysis: "https://doi.org/10.1016/j.ijhydene.2023.02.049"
+          Hydrogen evolution: "https://doi.org/10.1016/j.mtsust.2023.100585"
           LinkedIn: ""
           Facebook: ""
           Instagram: ""
           YouTube: ""
           Website: ""
-      - title: "Materials characterization and surface analysis"
-        text: "I use X-ray diffraction to study how atoms are arranged, spectroscopy to examine chemical bonding, and electron microscopy to see how a material’s surface changes. I combine these measurements with performance tests to understand which features matter for a given application."
+      - title: "Energy Storage"
+        id: storage
+        diagram: "/assets/energy-storage.svg"
+        alt: "Oppositely charged ions collect at the two electrode surfaces of a supercapacitor."
+        keywords: "Batteries · Supercapacitors"
+        points:
+          - "In batteries, I’m interested in how the spacing between layers affects the speed at which ions move through an electrode."
+          - "For supercapacitors, I focus on how pore size affects the surface area that ions can reach during rapid charging."
         links:
           LinkedIn: ""
           Facebook: ""
@@ -33,4 +52,32 @@ groups:
           YouTube: ""
           Website: ""
 ---
-<p>My research focuses on how a material’s structure affects its behavior in energy conversion and water treatment. See my <a href="/publications/">publications</a> for the full studies.</p>
+<h1>{{ page.title | escape }}</h1>
+<p>I design functional materials for energy conversion and storage. I study how changes in a material’s structure affect its ability to absorb light, drive chemical reactions, and store charge.</p>
+{% for group in page.groups %}
+  <div class="research-areas" id="{{ group.id }}">
+    {% for item in group.items %}
+      <article class="area" id="{{ item.id }}" aria-labelledby="{{ item.id }}-title">
+        <img src="{{ item.diagram | escape }}" alt="{{ item.alt | escape }}" width="144" height="144">
+        <div class="area-heading">
+          <h2 id="{{ item.id }}-title">{{ item.title | escape }}</h2>
+          <p>{{ item.keywords | escape }}</p>
+        </div>
+        <div class="area-body">
+          <ul>
+            {% for point in item.points %}<li>{{ point | escape }}</li>{% endfor %}
+          </ul>
+          <div class="activity-links">
+            {% for link in item.links %}
+              {% assign address = link[1] | strip %}
+              {% assign protocol = address | slice: 0, 8 %}
+              {% if protocol == 'https://' %}
+                <a href="{{ address | escape }}" aria-label="{{ link[0] | escape }} · {{ item.title | escape }}">{{ link[0] | escape }}</a>
+              {% endif %}
+            {% endfor %}
+          </div>
+        </div>
+      </article>
+    {% endfor %}
+  </div>
+{% endfor %}

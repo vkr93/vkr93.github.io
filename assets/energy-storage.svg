@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144">
+  <title>Charge storage at two electrode interfaces</title>
+  <defs>
+    <g id="pair" stroke-width="1.8">
+      <circle r="7.5" stroke="#a96a0c" fill="#ffd276"/>
+      <path d="M-3.6 0h7.2M0-3.6v7.2" stroke="#734508"/>
+      <circle cy="36" r="7.5" stroke="#126879" fill="#b1e7e5"/>
+      <path d="M-3.6 36h7.2" stroke="#0e5664"/>
+    </g>
+    <path id="minus" d="M-5 0H5"/>
+    <g id="plus"><use href="#minus"/><path d="M0-5V5"/></g>
+  </defs>
+  <g stroke="#134760" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M72 7v14m0 102v14"/>
+    <rect x="15" y="31" width="114" height="82" rx="7" fill="#e7f4f6" stroke-width="1.7" stroke="#82b5bf"/>
+    <rect x="9" y="19" width="126" height="22" rx="4" fill="#1c7888"/>
+    <path d="M15 24h114" opacity=".32" stroke="white" stroke-width="1.6"/>
+    <rect x="9" y="103" width="126" height="22" rx="4" fill="#fec35c"/>
+    <path d="M15 120h114" opacity=".32" stroke="#c5871c" stroke-width="1.6"/>
+    <g stroke="white">
+      <use href="#minus" x="27" y="30"/><use href="#minus" x="57" y="30"/>
+      <use href="#minus" x="87" y="30"/><use href="#minus" x="117" y="30"/>
+    </g>
+    <use href="#plus" x="27" y="114"/><use href="#plus" x="57" y="114"/>
+    <use href="#plus" x="87" y="114"/><use href="#plus" x="117" y="114"/>
+    <path d="M16 72h112" stroke="#81aeb7" stroke-width="2.5" stroke-dasharray="3 5"/>
+    <use href="#pair" x="28" y="54"/><use href="#pair" x="50" y="54"/>
+    <use href="#pair" x="72" y="54"/><use href="#pair" x="94" y="54"/><use href="#pair" x="116" y="54"/>
+  </g>
+</svg>
