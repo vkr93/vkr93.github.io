@@ -3,7 +3,7 @@ layout: post
 section: blog
 title: "Your post title"
 place: "City, country"
-description: "Write one sentence for the Travel & Blog page."
+description: "Write one sentence for the Travel page."
 links:
   LinkedIn: ""
   Instagram: ""

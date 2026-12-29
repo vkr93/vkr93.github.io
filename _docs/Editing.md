@@ -10,12 +10,17 @@ Open the appropriate file and use the pencil icon. Edit the title, date or descr
 | --- | --- |
 | About me, interests and background | [index.html](../index.html) |
 | Contact details and navigation | [Shared layout](../_layouts/default.html) |
-| Leadership, volunteering and memberships | [Leadership](../leadership/index.html) |
-| Education, employment, conferences, workshops and skills | [Experience](../experience/index.html) |
+| Research areas and related papers | [Research Areas](../research/index.html) |
+| Volunteering, leadership and memberships | [Community and Leadership](../leadership/index.html) |
+| Entrepreneurship programs and pitches | [Entrepreneurship](../entrepreneurship/index.html) |
+| Travel page and entries | [Travel](../blog/index.html) and [posts](../_posts) |
+| Education, employment, conferences, workshops and skills | [Professional Experience](../experience/index.html) |
 | Teaching and mentoring | [Teaching](../teaching/index.html) |
 | Honors and awards | [Honors](../honors/index.html) |
 | Published papers and book contributions | [Publications](../publications/index.html) |
-| Downloadable CV | [Vinod-Kumar-CV.pdf](../files/Vinod-Kumar-CV.pdf) |
+| Resume link (two-page PDF) | [Vinod-Kumar-CV.pdf](../files/Vinod-Kumar-CV.pdf) |
+
+The Honors page is linked from Professional Experience. The Resume link downloads the current two-page CV. To update the PDF without editing any links, replace the existing file under the same name.
 
 Each entry has its own links. Paste a full HTTPS address between the quotes. Empty values stay out of the page. A link can point to an individual post, a video, an event or an organization. Change the label when needed. The site also accepts additional platforms.
 

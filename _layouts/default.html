@@ -12,7 +12,7 @@
   <div class="site">
     <header class="profile">
       <a class="portrait" href="/" aria-label="Vinod Kumar, home">
-        <img src="/assets/vinod-kumar.webp" width="550" height="550" alt="Vinod Kumar on the Rice University campus">
+        <img src="/assets/vinod-kumar.webp" width="1080" height="1080" alt="Vinod Kumar wearing a Rice University sweatshirt">
       </a>
       <div class="identity">
         <a class="name" href="/">Vinod Kumar</a>
@@ -42,21 +42,49 @@
         </a>
       </div>
     </header>
-    <div class="right">
-      <nav aria-label="Main">
+    <nav aria-label="Main">
+      <button type="button" class="menu-button" aria-controls="sections" aria-expanded="false" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg> Menu
+      </button>
+      <div id="sections">
         <a href="/" {% if page.section == 'home' %}aria-current="page"{% endif %}>Home</a>
-        <a href="/publications/" {% if page.section == 'publications' %}aria-current="page"{% endif %}>Publications</a>
-        <a href="/leadership/" {% if page.section == 'leadership' %}aria-current="page"{% endif %}>Leadership</a>
-        <a href="/experience/" {% if page.section == 'experience' %}aria-current="page"{% endif %}>Experience</a>
+        <a href="/research/" {% if page.section == 'research' %}aria-current="page"{% endif %}>Research Areas</a>
+        <a href="/publications/" {% if page.section == 'publications' %}aria-current="page"{% endif %}>Publication</a>
+        <a href="/experience/" {% if page.section == 'experience' %}aria-current="page"{% endif %}>Professional Experience</a>
         <a href="/teaching/" {% if page.section == 'teaching' %}aria-current="page"{% endif %}>Teaching</a>
-        <a href="/honors/" {% if page.section == 'honors' %}aria-current="page"{% endif %}>Honors</a>
-        <a href="/blog/" {% if page.section == 'blog' %}aria-current="page"{% endif %}>Travel &amp; Blog</a>
-        <a class="cv" href="/files/Vinod-Kumar-CV.pdf" download="Vinod-Kumar-CV.pdf" aria-label="Download CV (PDF)">CV <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a>
-      </nav>
-      <main id="content" tabindex="-1">
-        {{ content }}
-      </main>
-    </div>
+        <a href="/leadership/" {% if page.section == 'leadership' %}aria-current="page"{% endif %}>Community and Leadership</a>
+        <a href="/entrepreneurship/" {% if page.section == 'entrepreneurship' %}aria-current="page"{% endif %}>Entrepreneurship</a>
+        <a href="/blog/" {% if page.section == 'blog' %}aria-current="page"{% endif %}>Travel</a>
+      </div>
+      <a class="cv" href="/files/Vinod-Kumar-CV.pdf" download="Vinod-Kumar-Resume.pdf" aria-label="Download resume (PDF)">Resume <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a>
+    </nav>
+    <main id="content" tabindex="-1">
+      {{ content }}
+    </main>
   </div>
+  <script>
+    const trigger = document.querySelector('.menu-button')
+    const navigation = trigger.closest('nav')
+    const phone = matchMedia('(max-width: 1023px)')
+    const collapse = () => trigger.setAttribute('aria-expanded', 'false')
+    trigger.hidden = false
+    trigger.addEventListener('click', () => {
+      trigger.setAttribute('aria-expanded', String(trigger.getAttribute('aria-expanded') !== 'true'))
+    })
+    document.addEventListener('click', event => {
+      if (!trigger.contains(event.target)) collapse()
+    })
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && trigger.getAttribute('aria-expanded') === 'true') {
+        collapse()
+        trigger.focus()
+      }
+    })
+    document.addEventListener('focusin', event => {
+      if (!navigation.contains(event.target)) collapse()
+    })
+    phone.addEventListener('change', collapse)
+    window.addEventListener('pageshow', collapse)
+  </script>
 </body>
 </html>
