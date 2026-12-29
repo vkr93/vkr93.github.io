@@ -171,3 +171,29 @@ main:has(.research-areas){max-width:none}
  .area-body{font-size:.95rem}
  .area-body .activity-links{column-gap:14px}
 }
+
+/* Professional Experience and its subpages */
+.career-nav{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 28px;margin-top:-8px;border-bottom:1px solid #ccd9df}
+.career-nav a{color:var(--muted);font-size:.97rem;font-weight:bold;text-decoration:none;padding:9px 0 12px;margin-bottom:-1px;border-bottom:2px solid transparent}
+.career-nav a:hover,.career-nav a[aria-current]{color:var(--link);border-color:currentColor}
+.career h2{font-size:1.55rem;margin:24px 0 0}
+.career article{margin-top:20px}
+.career article+article{margin-top:20px;padding-top:19px;border-top:1px solid #e6edef}
+.career section+section{margin-top:28px;border-top:1px solid #c3d3da}
+.career .entry-title{display:flex;align-items:baseline;justify-content:space-between;gap:2px 18px;flex-wrap:wrap}
+.entry-title span{color:var(--muted);font-size:.92rem;font-variant-numeric:tabular-nums}
+.career .meta{margin-top:2px;font-size:.96rem;color:#346078}
+.career article>p:not(.meta){font-size:1rem;line-height:1.56}
+.career #workshops article+article{margin-top:13px;padding-top:13px}
+.career #workshops h3{font-size:1.03rem}
+.references{margin-top:28px;padding-top:14px;border-top:1px solid var(--rule);color:var(--muted);font-size:.9rem}
+@media(max-width:710px){
+ .career-nav{justify-content:space-between;gap:0 9px}
+ .career-nav a{font-size:clamp(.795rem,3.75vw,.93rem)}
+ .career article+article{margin-top:16px;padding-top:16px}
+ .career .entry-title{display:block}
+ .entry-title span,.career .meta{font-size:.89rem}
+ .career h2{font-size:1.38rem}
+ .career article>p:not(.meta){font-size:.96rem}
+}
+@media print{.career-nav{display:none}}

@@ -14,13 +14,19 @@ Open the appropriate file and use the pencil icon. Edit the title, date or descr
 | Volunteering, leadership and memberships | [Community and Leadership](../leadership/index.html) |
 | Entrepreneurship programs and pitches | [Entrepreneurship](../entrepreneurship/index.html) |
 | Travel page and entries | [Travel](../blog/index.html) and [posts](../_posts) |
-| Education, employment, conferences, workshops and skills | [Professional Experience](../experience/index.html) |
+| Employment and undergraduate internships | [Work](../experience/index.html) |
+| Degrees, selected coursework, courses and workshops | [Education](../experience/education/index.html) |
+| Conferences and seminars | [Conferences](../experience/conferences/index.html) |
 | Teaching and mentoring | [Teaching](../teaching/index.html) |
 | Honors and awards | [Honors](../honors/index.html) |
 | Published papers and book contributions | [Publications](../publications/index.html) |
 | Resume link (two-page PDF) | [Vinod-Kumar-CV.pdf](../files/Vinod-Kumar-CV.pdf) |
 
-The Honors page is linked from Professional Experience. The Resume link downloads the current two-page CV. To update the PDF without editing any links, replace the existing file under the same name.
+Professional Experience opens on Work. Education, Conferences and Honors each have their own page. Use the Teaching page for the Dawood University roles and the MUET graduate internship. Describe technical skills where you used them in each role.
+
+On Education, edit the `coursework` line for a degree or add an item to the `workshops` group for a course or workshop. Keep the `dates` field for the year or date range.
+
+The Resume link downloads the current two-page CV. To update the PDF without editing any links, replace the existing file under the same name.
 
 Each entry has its own links. Paste a full HTTPS address between the quotes. Empty values stay out of the page. A link can point to an individual post, a video, an event or an organization. Change the label when needed. The site also accepts additional platforms.
 
@@ -35,7 +41,7 @@ Each entry has its own links. Paste a full HTTPS address between the quotes. Emp
 
 The repository and all its branches are public. Keep personal contacts, unpublished work and student material without publication permission out of the files. Hidden headings and HTML comments are still readable in the source.
 
-The Publications file has empty headings for manuscripts under review and in preparation. The Experience file also retains an empty GRE heading, and Teaching has a place for approved student testimonials. They stay hidden while marked `hidden: true` or empty. When a paper appears, add its citation to a published year group. Only add a testimonial with the student's permission to publish the wording, name and any linked media.
+The Publications file has empty headings for manuscripts under review and in preparation. The Education file also retains an empty GRE heading, and Teaching has a place for approved student testimonials. They stay hidden while marked `hidden: true` or empty. When a paper appears, add its citation to a published year group. Only add a testimonial with the student's permission to publish the wording, name and any linked media.
 
 ## Edit a research area
 

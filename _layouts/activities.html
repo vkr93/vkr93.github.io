@@ -1,7 +1,17 @@
 ---
 layout: default
 ---
-<h1>{{ page.title | escape }}</h1>
+{% if page.panel %}
+  <h1>Professional Experience</h1>
+  <div class="career-nav" role="navigation" aria-label="Professional Experience">
+    <a href="/experience/" {% if page.panel == 'work' %}aria-current="page"{% endif %}>Work</a>
+    <a href="/experience/education/" {% if page.panel == 'education' %}aria-current="page"{% endif %}>Education</a>
+    <a href="/experience/conferences/" {% if page.panel == 'conferences' %}aria-current="page"{% endif %}>Conferences</a>
+    <a href="/honors/" {% if page.panel == 'honors' %}aria-current="page"{% endif %}>Honors</a>
+  </div>
+  <div class="career">
+{% endif %}
+{% unless page.panel %}<h1>{{ page.title | escape }}</h1>{% endunless %}
 {{ content }}
 {% for group in page.groups %}
   {% unless group.hidden %}
@@ -10,9 +20,12 @@ layout: default
         {% if group.heading %}<h2>{{ group.heading | escape }}</h2>{% endif %}
         {% for item in group.items %}
           <article>
+            {% if item.dates %}<div class="entry-title">{% endif %}
             <h3>{{ item.title | escape }}</h3>
+            {% if item.dates %}<span>{{ item.dates | escape }}</span></div>{% endif %}
             {% if item.meta %}<p class="meta">{{ item.meta | escape }}</p>{% endif %}
             {% if item.text %}<p>{{ item.text | escape }}</p>{% endif %}
+            {% if item.coursework %}<p class="coursework"><strong>Selected coursework</strong> · {{ item.coursework | escape }}</p>{% endif %}
             <div class="activity-links">
               {% for link in item.links %}
                 {% assign address = link[1] | strip %}
@@ -28,3 +41,5 @@ layout: default
     {% endif %}
   {% endunless %}
 {% endfor %}
+{% if page.panel == 'work' %}<p id="recommendations" class="references">References available on request.</p>{% endif %}
+{% if page.panel %}</div>{% endif %}
