@@ -8,9 +8,9 @@ layout: default
     <a href="/experience/education/" {% if page.panel == 'education' %}aria-current="page"{% endif %}>Education</a>
     <a href="/experience/conferences/" {% if page.panel == 'conferences' %}aria-current="page"{% endif %}>Conferences</a>
   </div>
-  <div class="career">
+  <div class="career entries">
 {% endif %}
-{% unless page.panel %}<h1>{{ page.title | escape }}</h1>{% endunless %}
+{% unless page.panel %}<h1>{{ page.title | escape }}</h1><div class="entries {{ page.section }}">{% endunless %}
 {{ content }}
 {% for group in page.groups %}
   {% unless group.hidden %}
@@ -18,21 +18,33 @@ layout: default
       <section id="{{ group.id }}">
         {% if group.heading %}<h2>{{ group.heading | escape }}</h2>{% endif %}
         {% for item in group.items %}
-          <article>
-            {% if item.dates %}<div class="entry-title">{% endif %}
-            <h3>{{ item.title | escape }}</h3>
-            {% if item.dates %}<span>{{ item.dates | escape }}</span></div>{% endif %}
-            {% if item.meta %}<p class="meta">{{ item.meta | escape }}</p>{% endif %}
-            {% if item.text %}<p>{{ item.text | escape }}</p>{% endif %}
-            {% if item.coursework %}<p class="coursework"><strong>Selected coursework</strong> · {{ item.coursework | escape }}</p>{% endif %}
-            <div class="activity-links">
-              {% for link in item.links %}
-                {% assign address = link[1] | strip %}
-                {% assign protocol = address | slice: 0, 8 %}
-                {% if protocol == 'https://' %}
-                  <a href="{{ address | escape }}" aria-label="{{ link[0] | escape }} · {{ item.title | escape }}">{{ link[0] | escape }}</a>
-                {% endif %}
-              {% endfor %}
+          <article{% if item.photo %} class="with-photo"{% endif %}>
+            {% if item.photo %}<img class="activity-photo" src="{{ item.photo | escape }}" alt="{{ item.alt | escape }}">{% endif %}
+            <div class="entry-content">
+              {% if item.dates %}<div class="entry-title">{% endif %}
+              {% if group.heading %}<h3>{{ item.title | escape }}</h3>{% endif %}
+              {% unless group.heading %}<h2 class="item-title">{{ item.title | escape }}</h2>{% endunless %}
+              {% if item.dates %}<span>{{ item.dates | escape }}</span></div>{% endif %}
+              {% if item.authors %}<p class="authors">{{ item.authors | escape | replace: 'V. Kumar', '<strong>V. Kumar</strong>' }}</p>{% endif %}
+              {% if item.meta %}<p class="meta">{{ item.meta | escape }}</p>{% endif %}
+              {% if item.text %}<p>{{ item.text | escape }}</p>{% endif %}
+              {% if item.coursework %}<p class="coursework"><strong>Selected coursework</strong> · {{ item.coursework | escape }}</p>{% endif %}
+              <div class="activity-links">
+                {% for link in item.links %}
+                  {% assign address = link[1] | strip %}
+                  {% assign protocol = address | slice: 0, 8 %}
+                  {% if protocol == 'https://' %}
+                    {% if link[0] == 'DOI' %}
+                      <a href="{{ address | escape }}" aria-label="View publication · {{ item.title | escape }}">View publication <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+                      <button type="button" class="copy-doi" data-doi="{{ address | escape }}" aria-label="Copy DOI · {{ item.title | escape }}" hidden>Copy DOI</button>
+                      <span class="copy-status" role="status"></span>
+                    {% endif %}
+                    {% unless link[0] == 'DOI' %}
+                      <a href="{{ address | escape }}" aria-label="{{ link[0] | escape }} · {{ item.title | escape }}">{{ link[0] | escape }} <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+                    {% endunless %}
+                  {% endif %}
+                {% endfor %}
+              </div>
             </div>
           </article>
         {% endfor %}
@@ -41,4 +53,4 @@ layout: default
   {% endunless %}
 {% endfor %}
 {% if page.panel == 'work' %}<p id="recommendations" class="references">References available on request.</p>{% endif %}
-{% if page.panel %}</div>{% endif %}
+</div>

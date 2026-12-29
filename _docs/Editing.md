@@ -8,7 +8,7 @@ Open the appropriate file and use the pencil icon. Edit the title, date or descr
 
 | What to edit | File |
 | --- | --- |
-| About me, interests and background | [index.html](../index.html) |
+| Intro, research interests and featured work | [index.html](../index.html) |
 | Contact details and navigation | [Shared layout](../_layouts/default.html) |
 | Research areas and related papers | [Research Areas](../research/index.html) |
 | Volunteering, leadership and memberships | [Community and Leadership](../leadership/index.html) |
@@ -27,6 +27,12 @@ Professional Experience opens on Work. Education and Conferences are sub-tabs. H
 On Education, edit the `coursework` line for a degree or add an item to the `workshops` group for a course or workshop. Keep the `dates` field for the year or date range.
 
 The Resume link downloads the current two-page CV. To update the PDF without editing any links, replace the existing file under the same name.
+
+The homepage highlights your first-author paper, MetOx work, and leadership. To feature different work, edit the title, link, and description for the corresponding section in [index.html](../index.html).
+
+For publications, use `authors` for the author list, `meta` for the journal and volume, and `text` for an optional finding. The site highlights “V. Kumar” in author lists and shows a copy button when a `DOI` link is present. Use a complete DOI address beginning with `https://doi.org/`.
+
+For a photo beside an activity, add `photo` and `alt` to the entry, following the example in [Community and Leadership](../leadership/index.html). Only link to photos you can share publicly.
 
 Each entry has its own links. Paste a full HTTPS address between the quotes. Empty values stay out of the page. A link can point to an individual post, a video, an event or an organization. Change the label when needed. The site also accepts additional platforms.
 
